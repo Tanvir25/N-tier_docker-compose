@@ -1,0 +1,13 @@
+services:
+  launchboard-db:
+    cpus: "1.0"
+    mem_limit: 1g
+
+  launchboard-backend:
+    cpus: "1.0"
+    mem_limit: 512m
+
+  launchboard-frontend:
+    cpus: "0.5"
+    mem_limit: 256m
+
